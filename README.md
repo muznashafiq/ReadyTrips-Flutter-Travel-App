@@ -47,9 +47,7 @@ The complete source code and documentation are available through my official pro
 Fiverr:
 (https://www.fiverr.com/s/wkR2a88)
 GumRoad:
-(https://muznashafiq.gumroad.com/l/lhxfar?_gl=1*1ftzyug*_ga*MTA5MzMzNDAzNi4xNzgwOTY1MzY3*_ga_6LJN6D94N6*czE3ODEwMDEzNDkkbzIkZzEkdDE3ODEwMDEzNjckajQyJGwwJGgw)
-
-For setup assistance, customization, backend configuration, publishing support, or premium services, please contact me.
+(https://muznashafiqdeveloper.gumroad.com/l/iofoa)For setup assistance, customization, backend configuration, publishing support, or premium services, please contact me.
 
 ## Screenshots
 
